@@ -1,0 +1,31 @@
+{
+  "terakhir_diperbarui": "16 Desember 2026",
+  "kepala_puskesmas": {
+    "nama": "dr. [Nama Kepala Puskesmas]",
+    "jabatan": "Kepala UPTD Puskesmas Sampanahan",
+    "instansi": "Dinas Kesehatan Kabupaten Kotabaru",
+    "catatan": "Memimpin penyelenggaraan upaya kesehatan masyarakat (UKM) dan upaya kesehatan perorangan (UKP) di wilayah kerja UPTD Puskesmas Sampanahan."
+  },
+  "kelompok_nakes": [
+    {
+      "profesi": "Dokter",
+      "peran": "Pelayanan medis umum, penanganan kegawatdaruratan/UGD, dan konsultasi klinis."
+    },
+    {
+      "profesi": "Perawat",
+      "peran": "Asuhan keperawatan rawat jalan, UGD 24 jam, gawat darurat, dan dukungan rujukan."
+    },
+    {
+      "profesi": "Bidan",
+      "peran": "Pelayanan KIA/KB, kesehatan reproduksi, persalinan, imunisasi, dan pelayanan desa."
+    },
+    {
+      "profesi": "Tenaga Kefarmasian & Analis Lab",
+      "peran": "Pengelolaan dan penyerahan obat/resep serta pemeriksaan laboratorium penunjang."
+    },
+    {
+      "profesi": "Gizi, Kesmas & Penunjang",
+      "peran": "Promosi kesehatan, gizi masyarakat, kesehatan lingkungan, pencatatan, dan administrasi."
+    }
+  ]
+}
