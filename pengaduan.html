@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanal Pengaduan — UPTD Puskesmas Sampanahan</title>
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="img/1000332805.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span>UGD &amp; Layanan Rujukan Ambulans UPTD Puskesmas Sampanahan Siaga 24 Jam</span>
+      <a href="tel:081200000000">Telepon Darurat: 0812-0000-0000</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="img/1000332805.svg" alt="Logo UPTD Puskesmas Sampanahan">
+        <div class="brand-text">
+          <strong>UPTD PUSKESMAS SAMPANAHAN</strong>
+          <span>Dinas Kesehatan Kabupaten Kotabaru</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">&#9776; Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="layanan.html">Layanan &amp; Jadwal</a></li>
+          <li><a href="edukasi.html">Edukasi &amp; Info</a></li>
+          <li><a href="skm.html">Survei SKM</a></li>
+          <li><a href="pengaduan.html">Pengaduan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Kanal Pengaduan &amp; Saran Masyarakat</h1>
+      <p>UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="grid-2">
+      <div class="card">
+        <h3>Formulir Pengaduan / Saran</h3>
+        <div class="alert alert-warning">
+          <strong>Jangan mencantumkan NIK, nomor rekam medis, atau data sensitif pribadi</strong> pada formulir ini.
+        </div>
+
+        <div id="aduanStatus" style="display:none;"></div>
+
+        <form id="aduanForm">
+          <div class="form-group">
+            <label for="aduanNama">Nama Pelapor (Boleh dikosongkan / Anonim)</label>
+            <input type="text" id="aduanNama" maxlength="80" placeholder="Contoh: Warga Sampanahan">
+          </div>
+
+          <div class="form-group">
+            <label for="aduanKategori">Kategori Pengaduan / Saran *</label>
+            <select id="aduanKategori" required>
+              <option value="Saran Perbaikan Layanan">Saran Perbaikan Layanan</option>
+              <option value="Waktu Tunggu / Alur Pelayanan">Waktu Tunggu / Alur Pelayanan</option>
+              <option value="Komunikasi & Sikap Petugas">Komunikasi &amp; Sikap Petugas</option>
+              <option value="Sarana & Kebersihan Lingkungan">Sarana &amp; Kebersihan Lingkungan</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="aduanIsi">Uraian Pengaduan atau Saran *</label>
+            <textarea id="aduanIsi" rows="5" maxlength="1200" required placeholder="Tuliskan uraian singkat, unit/layanan terkait, serta saran perbaikan..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Kirim Pengaduan / Saran</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Mekanisme Penanganan Masukan</h3>
+        <ol style="padding-left: 18px; color: var(--text-muted); font-size: 0.94rem; line-height: 1.8;">
+          <li><strong>Penerimaan:</strong> Masukan diterima melalui kanal digital maupun kotak saran/meja informasi Puskesmas.</li>
+          <li><strong>Pencatatan &amp; Verifikasi:</strong> Tim pengelola mencatat dan menelaah substansi pengaduan.</li>
+          <li><strong>Koordinasi Tindak Lanjut:</strong> Diteruskan ke unit atau penanggung jawab terkait untuk evaluasi dan penyelesaian.</li>
+          <li><strong>Umpan Balik:</strong> Tindak lanjut disampaikan sesuai prosedur penanganan pengaduan Puskesmas.</li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">&copy; 2026 UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

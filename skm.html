@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survei SKM — UPTD Puskesmas Sampanahan</title>
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="img/1000332805.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span>UGD &amp; Layanan Rujukan Ambulans UPTD Puskesmas Sampanahan Siaga 24 Jam</span>
+      <a href="tel:081200000000">Telepon Darurat: 0812-0000-0000</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="img/1000332805.svg" alt="Logo UPTD Puskesmas Sampanahan">
+        <div class="brand-text">
+          <strong>UPTD PUSKESMAS SAMPANAHAN</strong>
+          <span>Dinas Kesehatan Kabupaten Kotabaru</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">&#9776; Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="layanan.html">Layanan &amp; Jadwal</a></li>
+          <li><a href="edukasi.html">Edukasi &amp; Info</a></li>
+          <li><a href="skm.html">Survei SKM</a></li>
+          <li><a href="pengaduan.html">Pengaduan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Survei Kepuasan Masyarakat (SKM)</h1>
+      <p>UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="grid-2">
+      <div class="card">
+        <h3>Kuesioner Kepuasan Layanan</h3>
+        <p style="margin-bottom: 14px;">Tidak perlu mencantumkan NIK atau nomor rekam medis.</p>
+
+        <div id="skmStatus" style="display:none;"></div>
+
+        <form id="skmForm">
+          <div class="form-group">
+            <label for="skmPoli">Unit Layanan yang Dikunjungi *</label>
+            <select id="skmPoli" required>
+              <option value="">-- Pilih Unit Layanan --</option>
+              <option value="Loket Pendaftaran">Loket Pendaftaran</option>
+              <option value="Poli Umum & Lansia">Poli Umum &amp; Lansia</option>
+              <option value="Poli KIA / KB / Imunisasi">Poli KIA / KB / Imunisasi</option>
+              <option value="Poli Gigi">Poli Gigi</option>
+              <option value="UGD & Persalinan">UGD &amp; Persalinan</option>
+              <option value="Laboratorium / Farmasi">Laboratorium / Farmasi</option>
+              <option value="Cek Kesehatan Gratis (CKG)">Cek Kesehatan Gratis (CKG)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="skmNilai">Tingkat Kepuasan Pelayanan *</label>
+            <select id="skmNilai" required>
+              <option value="">-- Pilih Penilaian --</option>
+              <option value="Sangat Puas">Sangat Puas</option>
+              <option value="Puas">Puas</option>
+              <option value="Cukup Puas">Cukup Puas</option>
+              <option value="Kurang Puas">Kurang Puas</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="skmSaran">Saran / Masukan (Opsional)</label>
+            <textarea id="skmSaran" rows="4" maxlength="600" placeholder="Tuliskan masukan Anda untuk perbaikan pelayanan..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Kirim Penilaian</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Informasi Evaluasi Mutu</h3>
+        <p style="margin-bottom: 14px;">Hasil Survei Kepuasan Masyarakat digunakan sebagai bahan evaluasi internal dan tindak lanjut perbaikan mutu pelayanan di UPTD Puskesmas Sampanahan.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Periode</th>
+                <th>Capaian IKM</th>
+                <th>Kategori</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Periode I - 2026</td>
+                <td><strong>88,40</strong></td>
+                <td>Baik</td>
+              </tr>
+              <tr>
+                <td>Periode II - 2025</td>
+                <td><strong>87,10</strong></td>
+                <td>Baik</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">&copy; 2026 UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

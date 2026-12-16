@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan &amp; Jadwal — UPTD Puskesmas Sampanahan</title>
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="img/1000332805.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span>UGD &amp; Layanan Rujukan Ambulans UPTD Puskesmas Sampanahan Siaga 24 Jam</span>
+      <a href="tel:081200000000">Telepon Darurat: 0812-0000-0000</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="img/1000332805.svg" alt="Logo UPTD Puskesmas Sampanahan">
+        <div class="brand-text">
+          <strong>UPTD PUSKESMAS SAMPANAHAN</strong>
+          <span>Dinas Kesehatan Kabupaten Kotabaru</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu">&#9776; Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="layanan.html">Layanan &amp; Jadwal</a></li>
+          <li><a href="edukasi.html">Edukasi &amp; Info</a></li>
+          <li><a href="skm.html">Survei SKM</a></li>
+          <li><a href="pengaduan.html">Pengaduan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Layanan &amp; Jadwal Pelayanan</h1>
+      <p>UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru</p>
+    </div>
+  </div>
+
+  <main class="container">
+    <section>
+      <div class="section-header">
+        <h2 class="section-title">Jadwal Pelayanan Unit / Poli</h2>
+        <button type="button" id="btnPrint" class="btn btn-outline no-print">Cetak / Simpan PDF</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Unit / Poli Layanan</th>
+              <th>Hari Layanan</th>
+              <th>Jam Pelayanan</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody id="jadwalTableBody">
+            <tr>
+              <td><strong>UGD &amp; Ruang Persalinan</strong></td>
+              <td>Senin – Minggu</td>
+              <td>24 Jam</td>
+              <td>Pelayanan kegawatdaruratan &amp; rujukan ambulans</td>
+            </tr>
+            <tr>
+              <td><strong>Poli Umum &amp; Lansia</strong></td>
+              <td>Senin – Sabtu</td>
+              <td>08.00 – 12.00 WITA</td>
+              <td>Pemeriksaan kesehatan umum &amp; penyakit tidak menular</td>
+            </tr>
+            <tr>
+              <td><strong>Poli KIA, KB &amp; Imunisasi</strong></td>
+              <td>Senin – Sabtu</td>
+              <td>08.00 – 12.00 WITA</td>
+              <td>Pemeriksaan kehamilan (ANC), nifas, KB, dan imunisasi dasar</td>
+            </tr>
+            <tr>
+              <td><strong>Poli Gigi &amp; Mulut</strong></td>
+              <td>Senin – Sabtu</td>
+              <td>08.00 – 12.00 WITA</td>
+              <td>Pelayanan kesehatan gigi dan mulut</td>
+            </tr>
+            <tr>
+              <td><strong>Laboratorium &amp; Farmasi</strong></td>
+              <td>Senin – Sabtu</td>
+              <td>Mengikuti Jam Poli</td>
+              <td>Pemeriksaan penunjang &amp; pelayanan obat</td>
+            </tr>
+            <tr>
+              <td><strong>Cek Kesehatan Gratis (CKG)</strong></td>
+              <td>Senin – Sabtu</td>
+              <td>08.00 – 12.00 WITA</td>
+              <td>Skrining kesehatan sesuai kelompok usia</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta-note" id="jadwalUpdatedAt">Zona waktu: WITA. Jadwal dapat menyesuaikan hari libur nasional atau kegiatan lapangan.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Ketentuan Pendaftaran &amp; Pembiayaan</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Peserta JKN / BPJS Kesehatan</h3>
+          <p>Bagi peserta aktif yang terdaftar di FKTP Puskesmas Sampanahan, siapkan KTP/KK atau kartu JKN/Mobile JKN saat pendaftaran di loket.</p>
+        </div>
+        <div class="card">
+          <h3>Pasien Umum / Non-JKN</h3>
+          <p>Membawa identitas diri (KTP/KK). Ketentuan tarif retribusi layanan mengacu pada regulasi daerah yang berlaku dan dapat ditanyakan secara terbuka di loket pendaftaran.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">&copy; 2026 UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

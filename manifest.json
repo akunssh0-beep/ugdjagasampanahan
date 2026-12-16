@@ -1,0 +1,18 @@
+{
+  "name": "UPTD Puskesmas Sampanahan",
+  "short_name": "PKM Sampanahan",
+  "description": "Portal informasi layanan, jadwal poli, survei SKM, dan pengaduan UPTD Puskesmas Sampanahan — Dinas Kesehatan Kabupaten Kotabaru.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "img/1000332805.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
